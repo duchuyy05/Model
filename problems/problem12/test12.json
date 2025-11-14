@@ -1,0 +1,43 @@
+
+
+{
+  "function_name": "merge_intervals",
+  "test_cases": [
+    {
+      "parameters": {
+        "intervals": [[1,3],[2,6],[8,10],[15,18]]
+      },
+      "expected_output": [[1,6],[8,10],[15,18]]
+    },
+    {
+      "parameters": {
+        "intervals": [[1,4],[4,5]]
+      },
+      "expected_output": [[1,5]]
+    },
+    {
+      "parameters": {
+        "intervals": [[1,4],[0,4]]
+      },
+      "expected_output": [[0,4]]
+    },
+    {
+      "parameters": {
+        "intervals": [[1,4],[2,3]]
+      },
+      "expected_output": [[1,4]]
+    },
+    {
+      "parameters": {
+        "intervals": []
+      },
+      "expected_output": []
+    },
+    {
+      "parameters": {
+        "intervals": [[1,2]]
+      },
+      "expected_output": [[1,2]]
+    }
+  ]
+}

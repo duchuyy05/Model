@@ -1,0 +1,49 @@
+
+
+{
+  "function_name": "is_valid_parentheses",
+  "test_cases": [
+    {
+      "parameters": {
+        "s": "()[]{}"
+      },
+      "expected_output": true
+    },
+    {
+      "parameters": {
+        "s": "([)]"
+      },
+      "expected_output": false
+    },
+    {
+      "parameters": {
+        "s": "{[]}"
+      },
+      "expected_output": true
+    },
+    {
+      "parameters": {
+        "s": "("
+      },
+      "expected_output": false
+    },
+    {
+      "parameters": {
+        "s": ""
+      },
+      "expected_output": true
+    },
+    {
+      "parameters": {
+        "s": "((()))"
+      },
+      "expected_output": true
+    },
+    {
+      "parameters": {
+        "s": "((())"
+      },
+      "expected_output": false
+    }
+  ]
+}

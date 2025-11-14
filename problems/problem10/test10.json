@@ -1,0 +1,37 @@
+
+
+{
+  "function_name": "longest_consecutive",
+  "test_cases": [
+    {
+      "parameters": {
+        "nums": [100, 4, 200, 1, 3, 2]
+      },
+      "expected_output": 4
+    },
+    {
+      "parameters": {
+        "nums": [0, 3, 7, 2, 5, 8, 4, 6, 0, 1]
+      },
+      "expected_output": 9
+    },
+    {
+      "parameters": {
+        "nums": []
+      },
+      "expected_output": 0
+    },
+    {
+      "parameters": {
+        "nums": [1]
+      },
+      "expected_output": 1
+    },
+    {
+      "parameters": {
+        "nums": [10, 5, 12, 3]
+      },
+      "expected_output": 1
+    }
+  ]
+}

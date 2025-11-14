@@ -1,0 +1,37 @@
+
+
+{
+  "function_name": "word_ladder_length",
+  "test_cases": [
+    {
+      "parameters": {
+        "words": ["hit", "hot", "dot", "dog", "lot", "log", "cog"]
+      },
+      "expected_output": 5
+    },
+    {
+      "parameters": {
+        "words": ["a", "b", "c"]
+      },
+      "expected_output": 3
+    },
+    {
+      "parameters": {
+        "words": ["hot", "dot", "dog"]
+      },
+      "expected_output": 3
+    },
+    {
+      "parameters": {
+        "words": ["hit", "cog"]
+      },
+      "expected_output": 0
+    },
+    {
+      "parameters": {
+        "words": ["one", "onx", "ony", "onz", "cng"]
+      },
+      "expected_output": 0
+    }
+  ]
+}

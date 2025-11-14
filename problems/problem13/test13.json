@@ -1,0 +1,42 @@
+
+{
+  "function_name": "min_cut_palindrome_partitioning",
+  "test_cases": [
+    {
+      "parameters": {
+        "s": "aab"
+      },
+      "expected_output": 1
+    },
+    {
+      "parameters": {
+        "s": "a"
+      },
+      "expected_output": 0
+    },
+    {
+      "parameters": {
+        "s": "ab"
+      },
+      "expected_output": 1
+    },
+    {
+      "parameters": {
+        "s": "aba"
+      },
+      "expected_output": 0
+    },
+    {
+      "parameters": {
+        "s": "abcba"
+      },
+      "expected_output": 0
+    },
+    {
+      "parameters": {
+        "s": "abcdef"
+      },
+      "expected_output": 5
+    }
+  ]
+}

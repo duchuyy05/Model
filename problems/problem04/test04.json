@@ -1,0 +1,49 @@
+
+
+{
+  "function_name": "length_of_longest_substring_two_distinct",
+  "test_cases": [
+    {
+      "parameters": {
+        "s": "eceba"
+      },
+      "expected_output": 3
+    },
+    {
+      "parameters": {
+        "s": "ccaabbb"
+      },
+      "expected_output": 5
+    },
+    {
+      "parameters": {
+        "s": "abcabcbb"
+      },
+      "expected_output": 2
+    },
+    {
+      "parameters": {
+        "s": "a"
+      },
+      "expected_output": 1
+    },
+    {
+      "parameters": {
+        "s": ""
+      },
+      "expected_output": 0
+    },
+    {
+      "parameters": {
+        "s": "aaaa"
+      },
+      "expected_output": 4
+    },
+    {
+      "parameters": {
+        "s": "abcdef"
+      },
+      "expected_output": 2
+    }
+  ]
+}

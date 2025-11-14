@@ -1,0 +1,43 @@
+
+
+{
+  "function_name": "count_vowels",
+  "test_cases": [
+    {
+      "parameters": {
+        "s": "Hello World"
+      },
+      "expected_output": 3
+    },
+    {
+      "parameters": {
+        "s": "AEIOU"
+      },
+      "expected_output": 5
+    },
+    {
+      "parameters": {
+        "s": "bcdfg"
+      },
+      "expected_output": 0
+    },
+    {
+      "parameters": {
+        "s": "aEiOu"
+      },
+      "expected_output": 5
+    },
+    {
+      "parameters": {
+        "s": ""
+      },
+      "expected_output": 0
+    },
+    {
+      "parameters": {
+        "s": "Programming is awesome!"
+      },
+      "expected_output": 8
+    }
+  ]
+}

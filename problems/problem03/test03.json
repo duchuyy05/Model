@@ -1,0 +1,49 @@
+
+
+{
+  "function_name": "max_difference",
+  "test_cases": [
+    {
+      "parameters": {
+        "nums": [2, 3, 1, 7, 4]
+      },
+      "expected_output": 5
+    },
+    {
+      "parameters": {
+        "nums": [7, 1, 5, 4]
+      },
+      "expected_output": 4
+    },
+    {
+      "parameters": {
+        "nums": [1, 2, 3]
+      },
+      "expected_output": 2
+    },
+    {
+      "parameters": {
+        "nums": [3, 2, 1]
+      },
+      "expected_output": -1
+    },
+    {
+      "parameters": {
+        "nums": [1]
+      },
+      "expected_output": -1
+    },
+    {
+      "parameters": {
+        "nums": []
+      },
+      "expected_output": -1
+    },
+    {
+      "parameters": {
+        "nums": [-5, -2, -10, -1]
+      },
+      "expected_output": 9
+    }
+  ]
+}

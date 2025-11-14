@@ -1,0 +1,43 @@
+
+
+{
+  "function_name": "is_palindrome",
+  "test_cases": [
+    {
+      "parameters": {
+        "s": "A man a plan a canal Panama"
+      },
+      "expected_output": true
+    },
+    {
+      "parameters": {
+        "s": "race a car"
+      },
+      "expected_output": false
+    },
+    {
+      "parameters": {
+        "s": " "
+      },
+      "expected_output": true
+    },
+    {
+      "parameters": {
+        "s": "Madam"
+      },
+      "expected_output": true
+    },
+    {
+      "parameters": {
+        "s": "No lemon, no melon"
+      },
+      "expected_output": true
+    },
+    {
+      "parameters": {
+        "s": ""
+      },
+      "expected_output": true
+    }
+  ]
+}

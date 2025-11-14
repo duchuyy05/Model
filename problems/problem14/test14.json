@@ -1,0 +1,37 @@
+
+
+{
+  "function_name": "max_depth_binary_tree",
+  "test_cases": [
+    {
+      "parameters": {
+        "tree": [3, [9, null, null], [20, [15, null, null], [7, null, null]]]
+      },
+      "expected_output": 3
+    },
+    {
+      "parameters": {
+        "tree": [1, null, [2, null, [3, null, [4, null, [5, null, null]]]]]
+      },
+      "expected_output": 5
+    },
+    {
+      "parameters": {
+        "tree": [1, [2, null, null], null]
+      },
+      "expected_output": 2
+    },
+    {
+      "parameters": {
+        "tree": [1]
+      },
+      "expected_output": 1
+    },
+    {
+      "parameters": {
+        "tree": null
+      },
+      "expected_output": 0
+    }
+  ]
+}
